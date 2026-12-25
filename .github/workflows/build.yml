@@ -16,5 +16,5 @@ jobs:
       - run: gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: waqid-dono-alert-jar
+          name: waqid-money-mod-jar
           path: build/libs/*.jar
